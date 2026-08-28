@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Gagan Kamati</h1>
 
 <p align="center">
-🎓 CSE'27 Student | ☕ Java Full Stack Developer | 🚀 Spring Boot Enthusiast
+🎓 CSE'27 Student | ☕ Java Developer | DevOps Engineer
 </p>
 
 <p align="center">
